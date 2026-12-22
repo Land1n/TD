@@ -1,0 +1,1 @@
+![The agent inserts a formula into a Word document](preview.svg)

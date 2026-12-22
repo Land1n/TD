@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="20" fill="#f3f5f9"/>
+  <!-- page of the coursework -->
+  <rect x="52" y="40" width="200" height="220" rx="8" fill="#ffffff" stroke="#b7c3d2" stroke-width="2"/>
+  <rect x="76" y="66" width="112" height="10" rx="4" fill="#2b579a"/>
+  <rect x="76" y="90" width="152" height="6" rx="3" fill="#d5dde8"/>
+  <rect x="76" y="104" width="152" height="6" rx="3" fill="#d5dde8"/>
+  <rect x="76" y="118" width="120" height="6" rx="3" fill="#d5dde8"/>
+  <rect x="76" y="140" width="152" height="52" rx="4" fill="#eef3fa" stroke="#b7c3d2" stroke-width="1.5"/>
+  <path d="M76 166h152M76 184h152M126 140v52M176 140v52" stroke="#b7c3d2" stroke-width="1.5"/>
+  <rect x="76" y="208" width="152" height="6" rx="3" fill="#d5dde8"/>
+  <rect x="76" y="222" width="104" height="6" rx="3" fill="#d5dde8"/>
+  <!-- agent side -->
+  <rect x="404" y="40" width="188" height="220" rx="16" fill="#ffffff" stroke="#b7c3d2" stroke-width="2"/>
+  <rect x="428" y="70" width="140" height="40" rx="10" fill="#2b579a"/>
+  <text x="498" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">add_heading</text>
+  <rect x="428" y="124" width="140" height="40" rx="10" fill="#e4edf8"/>
+  <text x="498" y="149" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#2b579a" text-anchor="middle">add_table</text>
+  <rect x="428" y="178" width="140" height="40" rx="10" fill="#e4edf8"/>
+  <text x="498" y="203" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#2b579a" text-anchor="middle">format_text</text>
+  <!-- transport -->
+  <path d="M260 122h136m-12-12 12 12-12 12" fill="none" stroke="#2b579a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M396 186H260m12-12-12 12 12 12" fill="none" stroke="#7b8b9f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="328" y="160" font-family="Consolas, monospace" font-size="13" fill="#7b8b9f" text-anchor="middle">stdio MCP</text>
+</svg>

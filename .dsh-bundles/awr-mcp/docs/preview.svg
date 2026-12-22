@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="20" fill="#f3f5f9"/>
+  <!-- schematic sheet -->
+  <rect x="40" y="50" width="250" height="200" rx="10" fill="#ffffff" stroke="#b7c3d2" stroke-width="2"/>
+  <path d="M70 150h30" stroke="#2b579a" stroke-width="3"/>
+  <rect x="100" y="140" width="30" height="20" fill="#e4edf8" stroke="#2b579a" stroke-width="2"/>
+  <path d="M130 150h40" stroke="#2b579a" stroke-width="3"/>
+  <path d="M170 150h30" stroke="#2b579a" stroke-width="3"/>
+  <rect x="200" y="140" width="30" height="20" fill="#e4edf8" stroke="#2b579a" stroke-width="2"/>
+  <path d="M230 150h30" stroke="#2b579a" stroke-width="3"/>
+  <path d="M170 150v40h60v-40" fill="none" stroke="#2b579a" stroke-width="3"/>
+  <rect x="190" y="190" width="20" height="10" fill="#f7c873" stroke="#b8860b" stroke-width="2"/>
+  <circle cx="70" cy="150" r="6" fill="#2b579a"/>
+  <circle cx="260" cy="150" r="6" fill="#2b579a"/>
+  <!-- graph -->
+  <rect x="340" y="50" width="260" height="200" rx="10" fill="#ffffff" stroke="#b7c3d2" stroke-width="2"/>
+  <path d="M370 80v140h210" fill="none" stroke="#7b8b9f" stroke-width="2"/>
+  <path d="M370 130c30 0 45-40 80-30s50 55 80 40 45-20 60-10" fill="none" stroke="#c0392b" stroke-width="3"/>
+  <path d="M370 180c30 0 45 10 80 0s50-15 80-5 45 5 60 0" fill="none" stroke="#2b579a" stroke-width="3"/>
+  <path d="M420 80v140" stroke="#b7c3d2" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M340 130h60m-10-10 10 10-10 10" fill="none" stroke="#7b8b9f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

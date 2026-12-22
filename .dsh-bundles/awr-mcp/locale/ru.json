@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Microwave Office (AWR)",
+    "description": "Подключает awr-mcp по stdio: агент создаёт проекты AWR, схемы, частотные развёртки, графики и запускает моделирование в Cadence AWR Design Environment.",
+    "detail": "docs/DETAIL.md"
+  }
+}

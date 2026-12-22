@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Документы Word (DOCX)",
+    "description": "Подключает office-word-mcp-server по stdio: агент создаёт и правит документы Word курсовой работы — стили, таблицы, сноски, оформление страниц.",
+    "detail": "docs/DETAIL.md"
+  }
+}

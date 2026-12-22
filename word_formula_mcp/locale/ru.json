@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Word Formula Writer",
+    "description": "Вставляет формулы OMML в Word-документы через python-docx",
+    "detail": "docs/DETAIL.md"
+  }
+}

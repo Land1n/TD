@@ -1,0 +1,21 @@
+﻿STDOUT non-JSON: 0
+STDERR tail:
+  !                              │                                  │
+  !                              │ C:\Users\Ivan\Desktop\LETI\тэд\. │
+  !                              │ tools\uv-tools\office-word-mcp-s │
+  !                              │ erver\Lib\site-packages\mcp\serv │
+  !                              │ er\mcpserver\tools\base.py:213   │
+  !                              │ in run                           │
+  !                              │                                  │
+  !                              │   210 │   │   │   raise ToolErro │
+  !                              │   211 │   │   except Exception a │
+  !                              │   212 │   │   │   # A crash: the │
+  !                              │ > 213 │   │   │   raise Unexpect │
+  !                              │   214                            │
+  !                              └──────────────────────────────────┘
+  !                              UnexpectedToolError: Error executing
+  !                              tool awr_status
+INIT OK: {"name": "awr", "version": ""}
+TOOLS: 26
+awr_status, awr_new_project, awr_open_project, awr_save_project, awr_set_frequencies, awr_set_log_frequencies, awr_add_schematic, awr_describe_schematic, awr_element_info, awr_add_element, awr_set_element_params, awr_remove_element, awr_connect, awr_add_wire, awr_add_equations, awr_add_graph, awr_set_graph_axes, awr_add_measurement, awr_simulate, awr_get_data, awr_add_marker, awr_add_marker_at_extremum, awr_list_markers, awr_add_graph_text, awr_add_schematic_text, awr_run_python
+AWR_STATUS: {"jsonrpc": "2.0", "id": 3, "result": {"content": [{"text": "Error executing tool awr_status", "type": "text"}], "isError": true}}

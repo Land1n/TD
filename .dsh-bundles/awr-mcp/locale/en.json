@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Microwave Office (AWR)",
+    "description": "Connects awr-mcp over stdio so the agent can create AWR projects, schematics, sweeps, graphs and simulations in Cadence AWR Design Environment.",
+    "detail": "docs/DETAIL.md"
+  }
+}

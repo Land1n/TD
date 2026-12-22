@@ -1,0 +1,18 @@
+- insert:
+    - id: word-formula-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: wordformula
+        transport: stdio
+        command: 'C:\Users\Ivan\Desktop\LETI\тэд\.tools\uv-tools\office-word-mcp-server\Scripts\python.exe'
+        args:
+          - '-X'
+          - 'utf8'
+          - 'C:\Users\Ivan\Desktop\LETI\тэд\word_formula_mcp\server.py'
+        cwd: 'C:\Users\Ivan\Desktop\LETI\тэд'
+        env:
+          PYTHONIOENCODING: utf-8
+          PYTHONUTF8: '1'
+        startupTimeoutMs: 60000
+        toolCallTimeoutMs: 60000
+        failOnStartupError: true

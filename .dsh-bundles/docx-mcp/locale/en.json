@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Word documents (DOCX)",
+    "description": "Connects office-word-mcp-server over stdio so the agent can create and edit Word coursework files, styles, tables, footnotes and page layout.",
+    "detail": "docs/DETAIL.md"
+  }
+}
